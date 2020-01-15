@@ -2,7 +2,7 @@
 
 Spletna stran ### Izbira in Nakup letalske karte
 
-Zasnovana spletna stran bo namenjena vse uporabnikom, ki bodo želeli kupiti letalsko karto bo lahko uporabnik na eni spletni strani izbral in kupil najcenejšo letalsko karto, ki mu bo ustrezala.
+Zasnovana spletna stran bo namenjena vsem uporabnikom, ki bodo želeli kupiti letalsko karto. Uporabnik bo lahko na eni spletni strani izbral in kupil najcenejšo letalsko karto, ki mu bo ustrezala.
 
 ## Zakaj na to spletno stran?
 
